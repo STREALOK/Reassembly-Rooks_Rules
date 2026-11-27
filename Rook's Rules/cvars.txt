@@ -1,0 +1,14 @@
+# Rook's Rules: where his Workshop items disagree on a limit, the biggest wins (26 Nov 2026)
+kConstructorBlockLimit = 999999
+kPointMax = 1004499
+kHealMaxDist = 100000
+# his pick: Splinter's look (Splinter's Graphics Overhaul's value)
+kBlurMenuRadius = 20
+# his pick: Splinter's look (Splinter's Graphics Overhaul's value)
+kStarColorVariation = 0.4
+# his pick: Splinter's look (Splinter's Graphics Overhaul's value)
+kStarInvDensity = 200000
+# his pick: Splinter's look (Splinter's Graphics Overhaul's value)
+kStarNoiseScale = 0.005
+# his pick: Splinter's look (Splinter's Graphics Overhaul's value)
+kWorleyColorRadius = 5000
