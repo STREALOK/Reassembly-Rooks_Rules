@@ -2,6 +2,9 @@
 
 A small settings mod for big modded games: where popular mods disagree on a limit, the biggest wins, and a few look settings are pinned.
 
+## New on 28 Nov 2026
+- A clearer thumbnail, readable on the game's Mods screen.
+
 ## What it sets
 - Ship block limit: 999999
 - Points limit: 1004499
