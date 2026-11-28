@@ -12,3 +12,11 @@ kStarInvDensity = 200000
 kStarNoiseScale = 0.005
 # his pick: Splinter's look (Splinter's Graphics Overhaul's value)
 kWorleyColorRadius = 5000
+# his pick, the wild galaxy: graveyards: twice the stock debris per sector (100), work for the scavengers
+kSectorDebrisBlocks = 200
+# his pick, the wild galaxy: wilder sectors: more plant kinds per sector (stock 15)
+kPlantTypesPerSector = 20
+# his pick, the wild galaxy: wilder sectors: bigger, more varied plants (stock {50,20})
+kPlantSizeMeanStddev = {65,25}
+# his pick, the wild galaxy: a clearer map: icons half again as big (stock 0.005)
+kMinimapIconFraction = 0.0075
